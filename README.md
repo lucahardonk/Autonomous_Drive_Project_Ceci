@@ -6,6 +6,7 @@
 - [🖼️ Foto del prototipo](#%EF%B8%8F-foto-del-prototipo)
 - [🧩 Diagramma fisico del sistema](#-diagramma-fisico-del-sistema)
 - [👤 Autori](#-autori)
+- [🚀 Lavori futuri](#-lavori-futuri)
 
 # 🚗 Autonomous Drive Project
 
@@ -13,6 +14,10 @@
 
 Il progetto **Autonomous Drive** ha l’obiettivo di realizzare una piattaforma sperimentale per la **guida autonoma in scala ridotta**, basata su **Arduino UNO R4 WiFi**.  
 Il sistema è attualmente controllabile **manualmente** attraverso un **modulo hardware di sterzo**, con feedback in tempo reale tra Arduino e Raspberry Pi.
+
+
+
+![rear view](documentation_material/images/project_poster.png) 
 
 ---
 
@@ -249,3 +254,10 @@ Questo schema mostra il collegamento fisico tra i principali componenti del veic
 ## 👤 Autori
 
 Progetto realizzato da **Cecilia Cavosi** e **Luca Hardonk**.
+
+--
+
+## 🚀 Lavori futuri
+
+Per adesso la macchina  è teleoperata tramite volante e marce, collegata al wifi di casa. lavori gia efettuati sono di aver conesso un Rasperry pi 5 e una depth camera intel d431i per la parte di visione e guida autonoma che verranno prossimamente.
+
