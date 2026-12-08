@@ -220,6 +220,10 @@ Vista frontale, laterale, posteriore e dall’alto del veicolo sperimentale:
 
 <p align="center"> <img src="images/front_car.jpeg" width="45%" alt="Vista frontale"> <img src="images/rear_car.jpeg" width="45%" alt="Vista posteriore"><br><br> <img src="images/left_side_car.jpeg" width="45%" alt="Vista laterale"> <img src="images/top_car.jpeg" width="45%" alt="Vista dall’alto"> </p>
 
+
+
+![Vista laterale](documentation_material/images/left_side_car.jpeg) 
+    
 ---
 
 
