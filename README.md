@@ -222,7 +222,7 @@ Vista frontale, laterale, posteriore e dall’alto del veicolo sperimentale:
 
 
 
-![Vista laterale](documentation_material/images/left_side_car.jpeg) 
+![Vista laterale](documentation_material/images/left_side_car.png) 
     
 ---
 
