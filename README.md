@@ -230,6 +230,14 @@ può essere copiata direttamente nella cartella `~/Arduino/libraries/` oppure si
 
 
 ![gif](documentation_material/images/oscillating_axle.gif) 
+
+
+![rear view](documentation_material/images/ceci_construction.jpg) 
+
+
+![rear view](documentation_material/images/ceci_wiring.jpg) 
+
+![rear view](documentation_material/images/finished_mechanichal.jpg) 
     
 ---
 
